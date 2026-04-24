@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'
+rel='stylesheet'>
+    <link rel="stylesheet" href="cadastro.css">
+    <title>Cadastro AnimeStore</title>
+</head>
+<body>
+    <main class="caixadachina">
+        <form class="form-cadastro">
+            <h1 class="titulo">Cadastrar-se</h1>
+            <p class="subtitle">Crie sua conta na Anime Store para acompanhar pedidos e montar sua coleção.</p>
+
+            <div class="input-box">
+                <label for="nome-completo">Nome Completo </label>
+                <div class="field">
+                    <input id="nome-completo" name="nome-completo" type="text" placeholder="Digite seu nome completo" required>
+                    <i class="bx bxs-user"></i>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <label for="nome-usuario">Nome de Usuário</label>
+                <div class="field">
+                    <input id="nome-usuario" name="nome-usuario" type="text" placeholder="Escolha um nome de usuário" required>
+                    <i class="bx bx-user-circle"></i>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <label for="email">E-mail</label>
+                <div class="field">
+                    <input id="email" name="email" type="email" placeholder="Digite seu e-mail" required>
+                    <i class="bx bxs-envelope"></i>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <label for="senha">Senha</label>
+                <div class="field">
+                    <input id="senha" name="senha" type="password" placeholder="Crie uma senha" required>
+                    <i class="bx bxs-lock-alt"></i>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <label for="repetir-senha">Repetir Senha</label>
+                <div class="field">
+                    <input id="repetir-senha" name="repetir-senha" type="password" placeholder="Repita sua senha" required>
+                    <i class="bx bxs-lock-alt"></i>
+                </div>
+            </div>
+
+            <div class="consentimento">
+                <label for="termos">
+                    <input id="termos" name="termos" type="checkbox" required>
+                    Permito que este website colete e armazene os dados digitados neste formulário.
+                </label>
+            </div>
+
+            <button class="login" type="submit">Criar Conta</button>
+
+            <div class="register-link">
+                <p>Já possui conta? <a href="login.html">Fazer login</a></p>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
